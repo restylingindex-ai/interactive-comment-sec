@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Comments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    
+    <div class="comment">
+      <div class="vote">
+        <button class="plus">+</button>
+        <span class="score">12</span>
+        <button class="minus">-</button>
+      </div>
+      <div class="content">
+        <div class="header">
+          <div class="user">
+            <img src="https://i.pravatar.cc/64?img=47" alt="">
+            <strong>amyrobson</strong>
+            <span>1 month ago</span>
+          </div>
+          <button class="replyBtn">↩ Reply</button>
+        </div>
+        <p>Impressive! Though it seems the drag feature could be improved. But overall it looks incredible. You've nailed the design and the responsiveness at various breakpoints works really well.</p>
+      </div>
+    </div>
+
+
+    <div class="comment">
+      <div class="vote">
+        <button class="plus">+</button>
+        <span class="score">5</span>
+        <button class="minus">-</button>
+      </div>
+      <div class="content">
+        <div class="header">
+          <div class="user">
+            <img src="https://i.pravatar.cc/64?img=12" alt="">
+            <strong>maxblagun</strong>
+            <span>2 weeks ago</span>
+          </div>
+          <button class="replyBtn">↩ Reply</button>
+        </div>
+        <p>Woah, your project looks awesome! How long have you been coding for? I'm still new, but think I want to dive into React as well soon. Perhaps you can give me an insight on where I can learn React? Thanks!</p>
+      </div>
+    </div>
+
+    
+    <div class="replies">
+
+      
+      <div class="comment reply-comment">
+        <div class="vote">
+          <button class="plus">+</button>
+          <span class="score">4</span>
+          <button class="minus">-</button>
+        </div>
+        <div class="content">
+          <div class="header">
+            <div class="user">
+              <img src="https://i.pravatar.cc/64?img=33" alt="">
+              <strong>ramsesmiron</strong>
+              <span>1 week ago</span>
+            </div>
+            <button class="replyBtn">↩ Reply</button>
+          </div>
+          <p><span class="mention">@maxblagun</span> If you're still new, I'd recommend focusing on the fundamentals of HTML, CSS, and JS before considering React. It's very tempting to jump ahead but lay a solid foundation first.</p>
+        </div>
+      </div>
+
+      <div class="comment reply-comment">
+        <div class="vote">
+          <button class="plus">+</button>
+          <span class="score">2</span>
+          <button class="minus">-</button>
+        </div>
+        <div class="content">
+          <div class="header">
+            <div class="user">
+              <img src="https://i.pravatar.cc/64?img=11" alt="">
+              <strong>juliusomo</strong>
+              <span class="you">you</span>
+              <span>2 days ago</span>
+            </div>
+            <div class="actions">
+              <button class="deleteBtn">🗑 Delete</button>
+              <button class="editBtn">✎ Edit</button>
+            </div>
+          </div>
+          <p class="myText"><span class="mention">@ramsesmiron</span> I couldn't agree more with this. Everything moves so fast and it always seems like everyone knows the newest library/ framework. But the fundamentals are what stay constant.</p>
+        </div>
+      </div>
+
+    </div>
+
+
+    <div class="add-comment">
+      <img src="https://i.pravatar.cc/64?img=11" alt="">
+      <textarea id="newComment" placeholder="Add a comment..."></textarea>
+      <button id="sendBtn">SEND</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+</body>
+</html>
